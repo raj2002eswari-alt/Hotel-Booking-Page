@@ -1,0 +1,48 @@
+.hotel-page-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/hotelbg.png');
+    background-size: cover;
+    height: 120vh;
+    width: 70vw;
+
+}
+
+.hotel-page-card-container {
+    background-color: #000000;
+    height: 30vh;
+    margin: 25px;
+    text-align: left;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+
+}
+
+.card-heading {
+    font-family: "Bree Serif";
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 100;
+}
+
+.card-paragraph1 {
+    font-family: "Roboto";
+    font-size: 13px;
+}
+
+.card-paragraph2 {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.button {
+    color: black;
+    font-family: "Roboto";
+    font-size: 13px;
+    text-align: center;
+    border-radius: 10px;
+    height: 8vh;
+    width: 25vw;
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
